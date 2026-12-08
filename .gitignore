@@ -19,3 +19,5 @@ dist/
 # Testing files
 .pytest_cache/
 .coverage
+venv/
+secrets.env
